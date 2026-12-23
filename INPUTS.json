@@ -1,0 +1,22 @@
+[
+  {
+    "file": "New folder (1).zip",
+    "sha256": "571da807a7b67ef17cbc09e3c40a499a1eb9ea82e2cb4aadb09423ef0a9fbba9"
+  },
+  {
+    "file": "peripheral_subsystem(2).zip",
+    "sha256": "ae6dab461060bba562fb8f01a22311c3a2726326f3df50df38bea14292e686cf"
+  },
+  {
+    "file": "TangNano20K_ENV_MONITOR_18C(1).zip",
+    "sha256": "e4e32ea6a4776e34d0ae0419a143e2ea962e9f5a1ef963724350eedaa79020f5"
+  },
+  {
+    "file": "TangNano20K_ALL_IN_ONE_UART_BOOT.zip",
+    "sha256": "10098da3ad6c9f07bce6e28ecba9bcf72883f92506b90a6d0d875c2a73336165"
+  },
+  {
+    "file": "btl3.zip",
+    "sha256": "e9f74d95c0351fc348098eb24b9faf52a712a69f9f7d7706eb038d8fc4b7d3ac"
+  }
+]
